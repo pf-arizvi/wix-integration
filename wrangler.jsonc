@@ -38,7 +38,7 @@
     "MINTSOFT_WRITES_ENABLED": "true",
     // Comma-separated Mintsoft ClientIds that may be written to. Any write for
     // another ClientId is refused before it leaves the Worker. 38 = Wix Test Client.
-    "MINTSOFT_ALLOWED_CLIENT_IDS": "38",
+    "MINTSOFT_ALLOWED_CLIENT_IDS": "38, 37",
     // Mintsoft WarehouseId sent on every order (required by PUT /api/Order). Same for all clients.
     "MINTSOFT_WAREHOUSE_ID": "3",
 
